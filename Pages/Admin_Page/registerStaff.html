@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FitZone Fitness Center</title>
+            <!-- css file connecter-->
+            <link rel="stylesheet" href="adminCSS/adminReg.css">
+    
+            <!-- fonts connecter-->
+            <style>
+               @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+               @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+               @import url('https://fonts.googleapis.com/css2?family=Gravitas+One&family=Lobster&family=Quicksand:wght@300..700&display=swap');
+                </style>
+                <!--font awesome icon connector-->
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    </head>
+<body>
+    <!-- Home page-->
+    <div class="container-main">
+        <nav>
+        <a href="#" class="logo">
+            <img src="../../Image/Logo.png" alt="Fitness Center Logo">
+        </a>
+        <div class="navbar">
+            <a href="../sign-in.html">Back To Main-Site</a>
+            </div>
+            </nav>
+            <div class="container">
+                <h2>Staff Sign-Up</h2>
+                <form action="registerStaff.php" method="POST">
+                    <label for="name">Username:</label>
+                    <input type="text" id="name" name="name" required>
+        
+                    
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+        
+                    <button type="submit">Register</button>
+                </form>
+                <p>Already have an account? <a href="loginStaff.html">Login here</a></p>
+            </div>
+        </body>
+        </html>

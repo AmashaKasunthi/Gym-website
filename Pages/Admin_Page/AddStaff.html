@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone Fitness Center</title>
+        <!-- css file connecter-->
+        <link rel="stylesheet" href="adminCSS/adminCSS.css">
+
+        <!-- fonts connecter-->
+        <style>
+           @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+          /* @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');*/
+           /*@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&family=Lobster&family=Quicksand:wght@300..700&display=swap');*/
+            </style>
+            <!--font awesome icon connector-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+       <!-- sign-in form-->
+             
+       <div class="addStaff-col">
+                
+        <a href="adminHomepg.php" class="close-btn">&times;</a>
+        <h3>Add Staff Members</h3>
+        <form class="adding-form" action="staffReg.php" method="post">
+            <input type="number" name="id" placeholder="Enter ID" required>
+            <input type="text" name="name" placeholder="Enter Name" required>
+            <input type="email" name="email" placeholder="Enter Email">
+            <input type="text" name="usernameStaff" placeholder="Enter Username" required>
+            <input type="password" name="passwordStaff" placeholder="Enter Password" required>
+            <input type="text" name="address" placeholder="Address" required>
+            <input type="number" name="phone_num" placeholder="Phone Number" required>
+            <select name="position" id="position" required>
+                <option value="-">Select Post</option>
+                <option value="Gym trainer">Gym Trainer</option>
+                <option value="Yoga coach">Yoga Coach</option>
+                <option value="Zumba coach">Zumba Coach</option>
+                <option value="Assistant">Assistant</option>
+                <option value="Cleaner">Cleaner</option>
+            </select>
+            <button type="submit" class="add-btn">Add</button>
+        </form>
+    </div>
+</body>
+</html>
+
+</body>
+</html>

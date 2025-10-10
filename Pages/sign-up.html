@@ -1,0 +1,70 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone Fitness Center</title>
+        <!-- css file connecter-->
+        <link rel="stylesheet" href="style/CSS.css">
+      <style>
+   /* @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');*/
+    /*@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');*/
+
+    </style>
+    <!--font awesome icon connector-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<!-- Home page-->
+<div class="container-main">
+    <nav>
+    <a href="#" class="logo">
+        <img src="../Image/Logo.png" alt="Fitness Center Logo">
+    </a>
+    <div class="navbar">
+        <a href="Home.html">HOME</a>
+        <a href="About.html">ABOUT US</a>
+        <a href="Services.html">SERVICES</a>
+        <a href="blog.html">BLOG</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="">|</a>
+        <a href="sign-up.html">SIGN-UP</a>
+    </div>
+    </nav>
+    <!-- sign-up form-->
+             
+    <div class="sign-form-box">
+        <h1 id="sign-title">REGISTER</h1>
+        <form action="register.php" method="post">
+            <div class="input-grp">
+                <div class="input-field">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Username" id="username" name="username" required>
+                        </div>
+                        <div class="input-field" id="emailField">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" placeholder="Email" id="email" name="email" required>
+                        </div>
+
+                        <div class="input-field">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" placeholder="Password" id="password" name="password" required>
+                        </div>
+
+                        <p>Forgot Password? </p>
+                    </div>
+                    <div class="btn-field1">
+                        <button type="submit" id="signinBtn">Sign-Up</button>
+                    </div>
+                    <p>Already Have an Account? <a href="sign-in.html"> Login</a></p>
+
+        </form>
+            </div>
+        </div>
+
+        <script>
+            let signupBtn = document.getElementById("signupBtn");
+            let signinBtn = document.getElementById("signinBtn");
+            let emailField = document.getElementById("emailField");
+            let title = document.getElementById("sign-title");
+        </script>
+</body>
+</html>
